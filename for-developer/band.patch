@@ -1,0 +1,134 @@
+--- band.html.live
++++ band.html
+@@ -3,12 +3,12 @@
+ <head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+-<title>Band Essentials – Theta Music Trainer</title>
++<title>Band Adventures – Theta Music Trainer</title>
+ <meta name="description" content="Gamified fundamentals practice for beginning band. Method-book aligned, no prep, works on any device. Plans from $39/year.">
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+ <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+ <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+-<link rel="preload" as="image" href="/sites/kichijoji.thetamusic.com/modules/tmcustom/media/sky-isles-poster.jpg">
++<link rel="preload" as="image" href="/sites/kichijoji.thetamusic.com/modules/tmcustom/media/band-adventures-hero-poster.jpg">
+ 
+ 			
+ <!-- Global site tag (gtag.js) - Google Analytics -->
+@@ -82,12 +82,16 @@
+ .hdr .wrap{display:flex;align-items:center;gap:24px;height:68px}
+ .logo{display:flex;align-items:center;gap:10px;font:600 1.15rem var(--head);text-decoration:none;color:#fff}
+ .logo-mark{width:30px;height:30px;flex:none}
++.logo-text{display:flex;flex-direction:column;justify-content:space-between;height:30px;white-space:nowrap}
++.logo-name{display:block;font-size:1.05rem;line-height:15px}
++.logo-sub{display:block;font-size:.78rem;line-height:12px;opacity:.85}
+ .hdr nav{display:flex;gap:26px;margin-left:auto;font-size:.95rem}
+ .hdr nav a{text-decoration:none;opacity:.8}.hdr nav a:hover{opacity:1}
+ .hdr .login{opacity:.8;text-decoration:none;font-size:.95rem}
+ .hdr .btn{padding:11px 20px;font-size:.92rem;box-shadow:none}
+ @media (max-width:860px){.hdr nav{display:none}.hdr .login{margin-left:auto}}
+ @media (max-width:420px){.hdr .login{display:none}.hdr .btn{margin-left:auto}}
++@media (max-width:360px){.hdr .wrap{gap:12px}}
+ 
+ /* Hero */
+ .hero{position:relative;background:radial-gradient(1200px 600px at 80% -10%,#3a2f8c 0%,transparent 60%),radial-gradient(900px 500px at -10% 110%,#5a1f74 0%,transparent 55%),var(--night);color:#fff;overflow:hidden;padding:72px 0 120px}
+@@ -233,7 +237,7 @@
+   <div class="wrap">
+     <a class="logo" href="/en" aria-label="Theta Music Trainer home">
+       <svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true"><rect x="4" y="2" width="32" height="5" fill="#f2b233"/><rect x="4" y="11" width="7" height="21" fill="#5661dc"/><rect x="15" y="11" width="10" height="4" fill="#ec6a24"/><rect x="15" y="19" width="10" height="4" fill="#fff"/><rect x="15" y="27" width="10" height="4" fill="#b5c21a"/><rect x="29" y="11" width="7" height="21" fill="#fff"/><rect x="4" y="35" width="21" height="4" fill="#fff"/><rect x="29" y="35" width="7" height="4" fill="#a019b4"/></svg>
+-      Theta Music
++      <span class="logo-text"><span class="logo-name">Theta Music</span><span class="logo-sub">Band Adventures</span></span>
+     </a>
+     <nav aria-label="Page sections">
+       <a href="#games">Games</a>
+@@ -251,12 +255,11 @@
+ <section class="hero" id="top">
+   <div class="wrap">
+     <div class="hero-copy">
+-      <span class="eyebrow" style="color:var(--gold)">Band Essentials for beginning band</span>
+       <h1>Turn fundamentals practice into a <em>daily habit</em> your students ask for.</h1>
+       <p class="sub">Fun, method-book-aligned games for rhythms, notes, fingerings and symbols. You assign, they play, and you see who needs help. No prep required.</p>
+       <div class="ctas">
+         <a class="btn btn-primary btn-lg" href="/en/social-media-pricing" data-cta="hero">See plans &amp; pricing <span class="arrow">→</span></a>
+-        <a class="btn btn-ghost" href="#games">Watch the games</a>
++        <a class="btn btn-ghost" href="#games">See the games</a>
+       </div>
+       <p class="micro">Plans from <b style="color:#fff">$9/month</b> · Teacher plan covers 30 students for $79/year</p>
+       <ul class="checks">
+@@ -267,8 +270,8 @@
+     </div>
+     <div class="hero-media">
+       <div class="player">
+-        <video id="heroVideo" autoplay muted loop playsinline preload="auto" poster="/sites/kichijoji.thetamusic.com/modules/tmcustom/media/sky-isles-poster.jpg" aria-label="Preview of Band Essentials games: Read Rhythms, Write Notes, Read Notes, and Terms & Symbols">
+-          <source src="/sites/kichijoji.thetamusic.com/modules/tmcustom/media/sky-isles.mp4" type="video/mp4">
++        <video id="heroVideo" autoplay muted loop playsinline preload="auto" poster="/sites/kichijoji.thetamusic.com/modules/tmcustom/media/band-adventures-hero-poster.jpg" aria-label="Preview of Band Adventures games: Read Rhythms, Fingering Trainer, Write Notes, Read Notes, and Terms & Symbols">
++          <source src="/sites/kichijoji.thetamusic.com/modules/tmcustom/media/band-adventures-hero.mp4" type="video/mp4">
+         </video>
+         <button class="vid-toggle" type="button" aria-label="Pause video" data-video="heroVideo"></button>
+       </div>
+@@ -309,8 +312,8 @@
+   <div class="wrap split">
+     <div class="reveal">
+       <span class="eyebrow">Why directors switch</span>
+-      <h2>You teach it in class. Band Essentials makes it stick at home.</h2>
+-      <p class="lead" style="margin-top:18px">Beginning band students need reps on fundamentals, but worksheets don't get done. Band Essentials turns that practice into short games kids actually want to play, so rehearsal time goes to making music.</p>
++      <h2>You teach it in class. Band Adventures makes it stick at home.</h2>
++      <p class="lead" style="margin-top:18px">Beginning band students need reps on fundamentals, but worksheets don't get done. Band Adventures turns that practice into short games kids actually want to play, so rehearsal time goes to making music.</p>
+       <div style="margin-top:28px"><a class="btn btn-primary" href="/en/social-media-pricing" data-cta="why">Compare plans <span class="arrow">→</span></a></div>
+     </div>
+     <div class="benefits reveal">
+@@ -331,19 +334,19 @@
+       <p class="lead" style="margin-top:14px">Each game targets one fundamental that transfers straight to the rehearsal room.</p>
+     </div>
+     <div class="cinema reveal">
+-      <video id="gamesVideo" autoplay muted loop playsinline preload="metadata" poster="/sites/kichijoji.thetamusic.com/modules/tmcustom/media/fantasy-poster.jpg" aria-label="Trailer showing Read Rhythms, Fingering Trainer, Write Notes and Terms & Symbols games">
+-        <source src="/sites/kichijoji.thetamusic.com/modules/tmcustom/media/fantasy.mp4" type="video/mp4">
++      <video id="gamesVideo" autoplay muted loop playsinline preload="metadata" poster="/sites/kichijoji.thetamusic.com/modules/tmcustom/media/band-adventures-games-poster.jpg" aria-label="Trailer showing Read Rhythms, Fingering Trainer, Write Notes, Read Notes, Terms & Symbols and Key Signatures games">
++        <source src="/sites/kichijoji.thetamusic.com/modules/tmcustom/media/band-adventures-games.mp4" type="video/mp4">
+       </video>
+       <button class="vid-toggle" type="button" aria-label="Pause video" data-video="gamesVideo"></button>
+     </div>
+ 
+     <div class="game-grid">
+-      <article class="game reveal"><div class="shot"><img loading="lazy" src="/sites/kichijoji.thetamusic.com/files/images/fyb_course_read_rhythms_flute.png" alt="Read Rhythms game screenshot"></div><div class="body"><span class="num">1</span><div><h3>Read Rhythms</h3><p>Tap and count rhythms in time to build solid timing.</p></div></div></article>
+-      <article class="game reveal"><div class="shot"><img loading="lazy" src="/sites/kichijoji.thetamusic.com/files/images/fyb_course_finger_notes.png" alt="Fingering Trainer game screenshot"></div><div class="body"><span class="num">2</span><div><h3>Fingering Trainer</h3><p>Interactive fingering charts for every band instrument.</p></div></div></article>
+-      <article class="game reveal"><div class="shot"><img loading="lazy" src="/sites/kichijoji.thetamusic.com/files/images/fyb_course_write_notes_flute.png" alt="Write Notes game screenshot"></div><div class="body"><span class="num">3</span><div><h3>Write Notes</h3><p>Drag notes to the right spot on the staff.</p></div></div></article>
+-      <article class="game reveal"><div class="shot"><img loading="lazy" src="/sites/kichijoji.thetamusic.com/files/images/fyb_course_read_notes_flute.png" alt="Read Notes game screenshot"></div><div class="body"><span class="num">4</span><div><h3>Read Notes</h3><p>Identify written notes instantly to build reading fluency.</p></div></div></article>
+-      <article class="game reveal"><div class="shot"><img loading="lazy" src="/sites/kichijoji.thetamusic.com/files/images/fyo_course_terms_and_symbols.png" alt="Terms and Symbols game screenshot"></div><div class="body"><span class="num">5</span><div><h3>Terms &amp; Symbols</h3><p>Race the clock to master musical vocabulary.</p></div></div></article>
+-      <article class="game reveal"><div class="shot"><img loading="lazy" src="/sites/kichijoji.thetamusic.com/files/images/fyo_course_read_key_signatures.png" alt="Key Signatures game screenshot"></div><div class="body"><span class="num">6</span><div><h3>Key Signatures</h3><p>Identify key signatures at a glance.</p></div></div></article>
++      <article class="game reveal"><div class="shot"><img loading="lazy" src="/sites/kichijoji.thetamusic.com/modules/tmcustom/media/band-adventures-read-rhythms.jpg" alt="Read Rhythms game screenshot"></div><div class="body"><span class="num">1</span><div><h3>Read Rhythms</h3><p>Tap and count rhythms in time to build solid timing.</p></div></div></article>
++      <article class="game reveal"><div class="shot"><img loading="lazy" src="/sites/kichijoji.thetamusic.com/modules/tmcustom/media/band-adventures-fingering-trainer.jpg" alt="Fingering Trainer game screenshot"></div><div class="body"><span class="num">2</span><div><h3>Fingering Trainer</h3><p>Interactive fingering charts for every band instrument.</p></div></div></article>
++      <article class="game reveal"><div class="shot"><img loading="lazy" src="/sites/kichijoji.thetamusic.com/modules/tmcustom/media/band-adventures-write-notes.jpg" alt="Write Notes game screenshot"></div><div class="body"><span class="num">3</span><div><h3>Write Notes</h3><p>Drag notes to the right spot on the staff.</p></div></div></article>
++      <article class="game reveal"><div class="shot"><img loading="lazy" src="/sites/kichijoji.thetamusic.com/modules/tmcustom/media/band-adventures-read-notes.jpg" alt="Read Notes game screenshot"></div><div class="body"><span class="num">4</span><div><h3>Read Notes</h3><p>Identify written notes instantly to build reading fluency.</p></div></div></article>
++      <article class="game reveal"><div class="shot"><img loading="lazy" src="/sites/kichijoji.thetamusic.com/modules/tmcustom/media/band-adventures-terms-and-symbols.jpg" alt="Terms and Symbols game screenshot"></div><div class="body"><span class="num">5</span><div><h3>Terms &amp; Symbols</h3><p>Race the clock to master musical vocabulary.</p></div></div></article>
++      <article class="game reveal"><div class="shot"><img loading="lazy" src="/sites/kichijoji.thetamusic.com/modules/tmcustom/media/band-adventures-key-signatures.jpg" alt="Key Signatures game screenshot"></div><div class="body"><span class="num">6</span><div><h3>Key Signatures</h3><p>Identify key signatures at a glance.</p></div></div></article>
+     </div>
+ 
+     <div class="inline-cta">
+@@ -357,7 +360,7 @@
+ <section class="section" id="tracking">
+   <div class="wrap split">
+     <div class="dash-art reveal">
+-      <img loading="lazy" src="/sites/kichijoji.thetamusic.com/modules/tmcustom/media/progress-dashboard.png" width="1262" height="724" alt="Teacher dashboard for Band Essentials 1 showing each student's completion, accuracy, points and color-coded progress by unit">
++      <img loading="lazy" src="/sites/kichijoji.thetamusic.com/modules/tmcustom/media/progress-dashboard.png" width="1262" height="724" alt="Teacher dashboard showing each student's completion, accuracy, points and color-coded progress by unit">
+     </div>
+     <div class="reveal">
+       <span class="eyebrow">For teachers</span>
+@@ -387,7 +390,7 @@
+         <figcaption class="who"><img loading="lazy" src="/sites/kichijoji.thetamusic.com/files/images/john_shawler.png" alt=""><div><b>John Shawler</b><span>Band Director, Winfield Middle School</span></div></figcaption>
+       </figure>
+       <figure class="quote reveal" style="margin:0">
+-        <blockquote>Theta Music Band Essentials allows me to spend more time doing what I love: teaching!</blockquote>
++        <blockquote>Theta Music Band Adventures allows me to spend more time doing what I love: teaching!</blockquote>
+         <figcaption class="who"><img loading="lazy" src="/sites/kichijoji.thetamusic.com/files/images/julia_paxton.png" alt=""><div><b>Julia Paxton</b><span>Band Director, Hurricane Middle School</span></div></figcaption>
+       </figure>
+     </div>
+@@ -404,7 +407,7 @@
+     <div class="faq">
+       <details><summary>Do students need to download anything?</summary><p>No. Games run in the browser on laptops, phones and tablets.</p></details>
+       <details><summary>Will it match the method book I use?</summary><p>Yes. The curriculum matches all major method books, so games reinforce what you're already teaching in class.</p></details>
+-      <details><summary>How do students sign in?</summary><p>Band Essentials integrates with Clever and ClassLink, so students can get in the same way they reach their other class tools.</p></details>
++      <details><summary>How do students sign in?</summary><p>Band Adventures integrates with Clever and ClassLink, so students can get in the same way they reach their other class tools.</p></details>
+       <details><summary>How much work is it for me?</summary><p>None beyond assigning games. There's no prep, and the progress dashboard shows accuracy, completion, speed and growth automatically.</p></details>
+       <details><summary>Which plan should I choose?</summary><p>Individual students pick Theta Player ($9/month or $39/year). Private instructors pick Theta Studio (1 teacher, 30 students). Band directors pick Theta School (500 students, 5 teachers).</p></details>
+       <details><summary>Can my school pay by purchase order?</summary><p>Yes. Purchase orders, PayPal, and all major credit cards are accepted, and you can request a W-9 from the pricing page.</p></details>
